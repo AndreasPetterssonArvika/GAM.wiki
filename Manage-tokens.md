@@ -2,11 +2,11 @@
 
 ## Show tokens for users in OU
 
-gam ou <ou> show token clientid <clientid>
+gam ou &lt;ou&gt; show token clientid &lt;clientid&gt;
 
 ## Delete tokens for users in OU
 
-gam ou <ou> delete token clientid <clientid>
+gam ou &lt;ou&gt; delete token clientid &lt;clientid&gt;
 
 ## Client IDs
 
