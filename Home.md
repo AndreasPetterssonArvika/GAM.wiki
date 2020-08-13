@@ -2,4 +2,4 @@
 
 A bunch of simple scripts that perform various functions
 
-Delete tokens
+[Manage tokens](./Manage-tokens)
